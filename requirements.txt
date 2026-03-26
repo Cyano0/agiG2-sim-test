@@ -1,3 +1,4 @@
 pinocchio
 meshcat
 numpy
+meshcatpy
